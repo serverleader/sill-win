@@ -1,0 +1,13 @@
+Sill-win
+Copyright 2026 ShadowAgent LLC
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Sill-win implements the wire protocol and host behavior of Sill
+(https://github.com/Saffsanity/sill):
+
+  Copyright 2026 Noah Saffer
+  Licensed under the Apache License, Version 2.0
+
+Sill-win is an independent project and is not affiliated with, sponsored by,
+or endorsed by the Sill project or its authors.
